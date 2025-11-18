@@ -23,3 +23,12 @@
 //
 // -- This will overwrite an existing command --
 // Cypress.Commands.overwrite('visit', (originalFn, url, options) => { ... })
+
+Cypress.Commands.add('fillMandatoryFieldsAndSubmit', (data = {
+    email: 'michelle@teste.com',
+    senha: 'Padrao01*',
+}) => {
+    cy.get('input[type=email]').type(data.email)
+    cy.get('input[type=password]').type(data.senha)
+    cy.get('button').contains('Entrar').click() // Outra forma de clicar no botão Enviar usando cy.contains()
+})
