@@ -24,7 +24,7 @@
 // -- This will overwrite an existing command --
 // Cypress.Commands.overwrite('visit', (originalFn, url, options) => { ... })
 
-Cypress.Commands.add('fillMandatoryFieldsAndSubmit', (data = {
+Cypress.Commands.add('login', (data = {
     email: 'michelle@teste.com',
     senha: 'Padrao01*',
 }) => {
